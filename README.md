@@ -21,23 +21,27 @@ I'm an Environmental Engineering student at **Manouba School of Engineering** in
 
 My interests sit at the intersection of **GIS, remote sensing, environmental data science, GeoAI, and sustainability**.
 
-## Experience & selected programmes
+## Featured contributions & programmes
 
-### GIS Data Analysis Intern · SmartSDG Tunisia
+### 1. SmartSDG Tunisia · GIS Data Analysis Internship
 *June–September 2026 · Remote*
 
-- Collaborated with a multidisciplinary team of researchers and students on the SmartSDG Tunisia platform.
-- Worked on transforming **120+ mixed-language agricultural datasets** without geographic coordinates into standardized, dashboard-ready GIS layers.
-- Supported geospatial data preparation for **SDG 2 – Zero Hunger** monitoring.
+Contributed to the SmartSDG Tunisia platform as part of a multidisciplinary team working on agricultural data preparation for SDG monitoring.
+
+- Helped transform **120+ mixed-language agricultural datasets** that lacked geographic coordinates into standardized, dashboard-ready GIS layers.
+- Supported data cleaning, structuring, and geospatial preparation for **SDG 2 – Zero Hunger** monitoring.
+- Collaborated with researchers and students to make complex agricultural data more usable for dashboard visualization and analysis.
 
 [Explore the SmartSDG Tunisia dashboard](https://mse.rnu.tn/smartsdg_tunisia/dashboard.html)
 
-### Selected participant · Semaine de la Mer 2026
-*WWF North Africa · Mahdia, Tunisia · 13–18 July 2026*
+### 2. WWF North Africa · Semaine de la Mer 2026
+*Selected participant · Mahdia, Tunisia · 13–18 July 2026*
 
-Selected for a practical training programme organized with INAT and OKIANOS, with support from GIZ. Topics included sustainable fisheries, aquaculture, blue economy, marine biodiversity, Posidonia habitats, marine turtles, wetlands, pollution, and climate change.
+Selected to participate in WWF North Africa’s marine programme, organized with INAT and OKIANOS, with support from GIZ.
 
-## Projects
+The programme explored marine and coastal sustainability topics, including sustainable fisheries, aquaculture, the blue economy, marine biodiversity, Posidonia habitats, marine turtles, wetlands, pollution, and climate change.
+
+## Personal & technical projects
 
 ### [Plant Flowering Web GIS](https://github.com/mohamedchandoul71-blip/plant-flowering-web-gis)
 An interactive Leaflet and OpenStreetMap application that combines parcel geometries with plant species and flowering-period information. The project includes a data-preparation pipeline that joins shapefile and spreadsheet records, generates GeoJSON, and provides filters for date, species, and distance.
