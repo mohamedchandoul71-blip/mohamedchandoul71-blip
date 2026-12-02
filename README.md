@@ -1,88 +1,64 @@
-<!--
-  Mohamed Chandoul | GitHub profile
-  Environmental engineering, GIS and geospatial data for sustainability.
--->
-
+<!-- GitHub profile README for Mohamed Chandoul -->
 <div align="center">
 
 # Mohamed Chandoul
 
-### Environmental Engineering Student · GIS & Geospatial Data Analysis
+**Environmental Engineering Student · GIS & Geospatial Data Analysis**
 
 Gabès, Tunisia
 
-[![GitHub](https://img.shields.io/badge/GitHub-mohamedchandoul71--blip-181717?logo=github)](https://github.com/mohamedchandoul71-blip)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-chandoul-1a3a5832a/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white)](mailto:mohamedchandoul71@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?logo=github)](https://github.com/mohamedchandoul71-blip)
 
 </div>
 
 ---
 
-## About me
+## About
 
-I'm an Environmental Engineering student at **Manouba School of Engineering** in Tunisia. I'm interested in applying GIS, remote sensing and data analysis to environmental challenges, especially water security, agricultural monitoring, climate resilience and ecosystem conservation.
+I'm an Environmental Engineering student at **Manouba School of Engineering** in Tunisia. I’m interested in applying geospatial technologies and data analysis to environmental challenges, particularly agricultural monitoring, drought risk, water security, climate resilience, and ecosystem conservation.
 
-My interests include **geospatial analysis, Earth observation, environmental data science, GeoAI, marine and coastal ecosystems, and sustainable development**.
+My interests sit at the intersection of **GIS, remote sensing, environmental data science, GeoAI, and sustainability**.
 
-## Experience
+## Experience & selected programmes
 
 ### GIS Data Analysis Intern · SmartSDG Tunisia
-*June 2026 – September 2026 · Remote*
+*June–September 2026 · Remote*
 
 - Collaborated with a multidisciplinary team of researchers and students on the SmartSDG Tunisia platform.
-- Contributed to a data-processing pipeline that transformed **120+ mixed-language agricultural datasets without geographic coordinates** into standardized, dashboard-ready GIS layers.
+- Worked on transforming **120+ mixed-language agricultural datasets** without geographic coordinates into standardized, dashboard-ready GIS layers.
 - Supported geospatial data preparation for **SDG 2 – Zero Hunger** monitoring.
 
 [Explore the SmartSDG Tunisia dashboard](https://mse.rnu.tn/smartsdg_tunisia/dashboard.html)
 
-### Selected Participant · Semaine de la Mer 2026
+### Selected participant · Semaine de la Mer 2026
 *WWF North Africa · Mahdia, Tunisia · 13–18 July 2026*
 
-Selected for a practical training programme organized with INAT and OKIANOS, with support from GIZ. The programme covered sustainable fisheries, aquaculture, blue economy, marine biodiversity, Posidonia habitats, marine turtles, wetlands, pollution and climate change.
+Selected for a practical training programme organized with INAT and OKIANOS, with support from GIZ. Topics included sustainable fisheries, aquaculture, blue economy, marine biodiversity, Posidonia habitats, marine turtles, wetlands, pollution, and climate change.
 
-## Projects & contributions
+## Projects
 
-### Tunisia Drought Early Warning System
-*Environmental monitoring · Drought risk*
+### [Plant Flowering Web GIS](https://github.com/mohamedchandoul71-blip/plant-flowering-web-gis)
+An interactive Leaflet and OpenStreetMap application that combines parcel geometries with plant species and flowering-period information. The project includes a data-preparation pipeline that joins shapefile and spreadsheet records, generates GeoJSON, and provides filters for date, species, and distance.
 
-Project work focused on monitoring agricultural and meteorological drought across Tunisia's 24 governorates. The platform description outlines the use of satellite imagery, climate information and local data to assess hazard, vulnerability, exposure and overall drought risk.
+**Work areas:** spatial data preparation, parcel-to-spreadsheet joins, flowering-month parsing, interactive map filtering, plant-specific symbology, and GitHub Pages deployment workflow.
 
-[Open the project](https://badis-6.github.io/Drought-Early-Warning-System/)
+### [Complexe Pilote Dashboard](https://github.com/mohamedchandoul71-blip/html-css-interface-projects)
+A single-page dashboard interface built with HTML, CSS, and JavaScript, using the Supabase JavaScript client. The interface includes dashboard-oriented components, forms, and theme styling. Backend operation depends on valid Supabase project configuration.
 
-### Cactus & Eucalyptus Flowering GIS Map
-*Web GIS · Leaflet · OpenStreetMap*
+### [HTML & CSS Interface Exercises](https://github.com/mohamedchandoul71-blip/complexe-pilote-dashboard)
+A collection of front-end practice pages, including a Trello-inspired Kanban task card and an Arabic right-to-left task-entry form.
 
-Developed an interactive mapping project for exploring plant parcels and flowering periods. The intended workflow combines parcel geospatial data with plant information so users can filter locations by plant type and flowering date.
-
-**Repository contributions reflected in the project:**
-- Worked on the interactive web-mapping project and its GitHub Pages deployment workflow.
-- Worked with parcel data and plant attributes for map-based filtering.
-- Iterated on map presentation, including plant-specific symbology and filter labels.
-
-[View source repository](https://github.com/mohamedchandoul71-blip/ljhhuhgy)
+### [Tunisia Drought Early Warning System](https://badis-6.github.io/Drought-Early-Warning-System/)
+A drought-monitoring project covering Tunisia’s 24 governorates. Its published description outlines the use of satellite imagery, climate information, and local data to assess hazard, vulnerability, exposure, and overall drought risk.
 
 ### Plant Responses to Drought · R Data Analysis
-*Exploratory data analysis*
-
-Conducted exploratory data analysis (EDA) on plant physiology data to investigate drought responses and water-use efficiency.
-
-### Complexe Pilote · Web Dashboard
-*HTML · CSS · JavaScript · Supabase*
-
-Built a browser-based dashboard interface with a defined visual design system, light/dark theme styling, dashboard layout components and interactive interface elements.
-
-[View source repository](https://github.com/mohamedchandoul71-blip/projectweb)
-
-### HTML & CSS Interface Exercises
-*HTML5 · CSS3*
-
-Created front-end practice interfaces, including a Trello-inspired Kanban task card and an Arabic right-to-left task-entry form using HTML form elements and CSS styling.
-
-[View source repository](https://github.com/mohamedchandoul71-blip/project)
+An exploratory data analysis project using plant physiology data to examine drought responses and water-use efficiency.
 
 ## Technical skills
 
-| Area | Tools & skills |
+| Area | Tools & knowledge |
 |---|---|
 | GIS | QGIS, ArcGIS |
 | Earth observation | Google Earth Engine (GEE), remote sensing |
@@ -111,10 +87,8 @@ Created front-end practice interfaces, including a Trello-inspired Kanban task c
 
 ## Connect
 
-I'm interested in opportunities and collaborations in GIS, environmental monitoring, geospatial data, water and climate resilience, and sustainable development.
-
+- **LinkedIn:** [Mohamed Chandoul](https://www.linkedin.com/in/mohamed-chandoul-1a3a5832a/)
 - **Email:** [mohamedchandoul71@gmail.com](mailto:mohamedchandoul71@gmail.com)
-- **GitHub:** [mohamedchandoul71-blip](https://github.com/mohamedchandoul71-blip)
 
 ---
 
